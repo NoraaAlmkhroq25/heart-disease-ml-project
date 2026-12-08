@@ -1,4 +1,4 @@
-# heart-disease-ml-project
+# Heart-Disease-ML-Project
 
 Supervised machine learning binary classification project evaluating clinical biomarkers for early cardiovascular diagnosis using the **UCI Cleveland Heart Disease Dataset**.
 
